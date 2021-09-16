@@ -2,7 +2,7 @@
 
  This is the place you will get to know how the bot actually works and how to use the bot precisely
 
-## Commands are as follows:
+## Commands:
 
 - `!music-info`: Shows you this list of music commands.  
 - `!play/p <name or link>`: Play the YouTube Song  
