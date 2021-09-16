@@ -1,6 +1,6 @@
 # Welcome to the wiki! of Anoushka's DJ
 
- This is the place you will get to know how the bot actually works and how to use the bot precisely
+ Get to know how to use bot.
 
 ## Commands:
 
