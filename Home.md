@@ -2,9 +2,9 @@
 
  This is the place you will get to know how the bot actually works and how to use the bot precisely
 
-## commands are as follows with explanations:
+## Commands are as follows:
 
-`!music-info`: Shows you this list of music commands.  
+- `!music-info`: Shows you this list of music commands.  
 - `!play/p <name or link>`: Play the YouTube Song  
 - `!force-play/fp <name or link>`: Plays a YouTube song right away, even if there is a song currently playing.  
 - `!pause`: Pause the currently playing track  
