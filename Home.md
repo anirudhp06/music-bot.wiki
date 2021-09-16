@@ -1,8 +1,8 @@
 # Welcome to the wiki! of Anoushka's DJ
 
-## This is the place you will get to know how the bot actually works and how to use the bot precisely
+ This is the place you will get to know how the bot actually works and how to use the bot precisely
 
-commands are as follows with explanations:
+## commands are as follows with explanations:
 
 `!music-info`: Shows you this list of music commands.  
 - `!play/p <name or link>`: Play the YouTube Song  
