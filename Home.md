@@ -29,4 +29,6 @@
 - Aliases for some of the command still has to be added, will be added soon
 ex: bot currently responds to `!play` but dosent respond to `!p`.
 
-Things to know: This is a private bot and cannot be added unless the creator of the bot has 'managing' role in a server.
+Things to know: 
+- This is a private bot and cannot be added unless the creator of the bot has 'managing' role in a server.
+- If you have any issues with the bot please contact Managers of the server.
